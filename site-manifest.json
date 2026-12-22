@@ -1,0 +1,245 @@
+[
+ {
+  "url": "https://heto.cc.cd/",
+  "status": 200,
+  "path": "index.html",
+  "bytes": 17730,
+  "sha256": "355f78a7f41b42c143514b3d144ad261368e78ad26f3bd08c7ac9829f5f73a0f",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/logo-1024.png",
+  "status": 200,
+  "path": "assets/logo-1024.png",
+  "bytes": 32763,
+  "sha256": "14abc061eb2dc2249b69ea380e9cfaee1346d1adcf50e9f56c8c75f11e5e8352",
+  "content_type": "image/png",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/favicon.svg",
+  "status": 200,
+  "path": "assets/favicon.svg",
+  "bytes": 354,
+  "sha256": "6996cb8cdd3343ca022707e53f1910abd1e83a2d25c8b3702ac9f899f163f8f1",
+  "content_type": "image/svg+xml",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/favicon.ico",
+  "status": 200,
+  "path": "assets/favicon.ico",
+  "bytes": 32038,
+  "sha256": "243002725cdf638f57af8a55edc43ad4fbede318e9e475ef2b9623af06f248f4",
+  "content_type": "image/vnd.microsoft.icon",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/icon-512.png",
+  "status": 200,
+  "path": "assets/icon-512.png",
+  "bytes": 26468,
+  "sha256": "475e22944491160cb26bee67092497d3f87e8a77413880b01ba76277977b7f89",
+  "content_type": "image/png",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/style-3.css",
+  "status": 200,
+  "path": "assets/style-3.css",
+  "bytes": 10768,
+  "sha256": "51021bdffafd443624d8065059b5c2d9ab4d6b7bb6b56cdb16abc54fada12c2e",
+  "content_type": "text/css",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/logo.svg",
+  "status": 200,
+  "path": "assets/logo.svg",
+  "bytes": 3330,
+  "sha256": "baad9681fec0fd4d1d66fe01d30891b62aea1c0c307a4bb765581457063c5606",
+  "content_type": "image/svg+xml",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/products/",
+  "status": 200,
+  "path": "products/index.html",
+  "bytes": 16457,
+  "sha256": "f6a92a01d74a5e997fbf90c140f3a757af39294a9932e2388d100357093a1762",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/about/",
+  "status": 200,
+  "path": "about/index.html",
+  "bytes": 5303,
+  "sha256": "2a67c144f15453806f0e016bbc0d83704dcf86a30ce91791ed6a20e87e6512c9",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/contact/",
+  "status": 200,
+  "path": "contact/index.html",
+  "bytes": 3647,
+  "sha256": "40c607ab0e4c0ac8f051622095cd8761a221f649e7edc3169f95f8cb0f174fbf",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/vedaverse/",
+  "status": 200,
+  "path": "vedaverse/index.html",
+  "bytes": 4739,
+  "sha256": "93a1654b04e99bfd83d206f235e5d5af923afaecd664b75b2ea0eb695b915215",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/savilia/",
+  "status": 200,
+  "path": "savilia/index.html",
+  "bytes": 4762,
+  "sha256": "a800cb1aae918246ada7b215d51cdca7d8101c6cb9b51709cadfc873466832d7",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/satro/",
+  "status": 200,
+  "path": "satro/index.html",
+  "bytes": 4804,
+  "sha256": "de9cad3b4103afe9ba032c7306c5a61934735a16554d9f08d763539d07e4f340",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/relay/",
+  "status": 200,
+  "path": "relay/index.html",
+  "bytes": 4712,
+  "sha256": "d6644859390339d100ef28ccb1cee658a69295115e3591efd7fc9e18a2114bf1",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/candid/",
+  "status": 200,
+  "path": "candid/index.html",
+  "bytes": 5207,
+  "sha256": "c2f8aeb8bd1810c5ded6a927da6541584d288a692be952592eee4446c0516d47",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/kinora/",
+  "status": 200,
+  "path": "kinora/index.html",
+  "bytes": 4631,
+  "sha256": "994359de864b7dbf1d19775d0d3f9726978b7f6a11a038adea8f9f24f840085f",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/stamp/",
+  "status": 200,
+  "path": "stamp/index.html",
+  "bytes": 4665,
+  "sha256": "962682f93866543bf1427cf95345c74f06b10f45445da37a9efe8d3893c11916",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/insight/",
+  "status": 200,
+  "path": "insight/index.html",
+  "bytes": 4801,
+  "sha256": "7eb1932439c4472938edd66de036ffa37363d7d2c34929b51435535439f6ccd2",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/ace/",
+  "status": 200,
+  "path": "ace/index.html",
+  "bytes": 4842,
+  "sha256": "9088271d0e510f2d2d3a9601bfab4d18c029f22f2699e3ca2e1904571eb13652",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/assistant/",
+  "status": 200,
+  "path": "assistant/index.html",
+  "bytes": 4591,
+  "sha256": "95bc0ede5225fb738e254aff1120e6d1db7204a9f2c44b2e338ec656c1317b61",
+  "content_type": "text/html",
+  "cache": "DYNAMIC"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/fonts/NotoSansArabic-Light.ttf",
+  "status": 200,
+  "path": "assets/fonts/NotoSansArabic-Light.ttf",
+  "bytes": 237644,
+  "sha256": "035916d396cd2eae7b493124e6672f9962e561ed4200bf615ec1a02c93c711e1",
+  "content_type": "font/ttf",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/fonts/NotoSansArabic-Regular.ttf",
+  "status": 200,
+  "path": "assets/fonts/NotoSansArabic-Regular.ttf",
+  "bytes": 244072,
+  "sha256": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+  "content_type": "font/ttf",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/fonts/NotoSansArabic-Medium.ttf",
+  "status": 200,
+  "path": "assets/fonts/NotoSansArabic-Medium.ttf",
+  "bytes": 250736,
+  "sha256": "435e1e78d69d2e77ec106325b8e4658917704395a1f55733ace639bb88c5a8b9",
+  "content_type": "font/ttf",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/fonts/NotoSansArabic-SemiBold.ttf",
+  "status": 200,
+  "path": "assets/fonts/NotoSansArabic-SemiBold.ttf",
+  "bytes": 253216,
+  "sha256": "e421a0ce8dcf4a4792f8c0295d76a6406f0474729579b15971bbfc518fa1735a",
+  "content_type": "font/ttf",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/fonts/NotoSansArabic-Bold.ttf",
+  "status": 200,
+  "path": "assets/fonts/NotoSansArabic-Bold.ttf",
+  "bytes": 252940,
+  "sha256": "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+  "content_type": "font/ttf",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/assets/fonts/NotoSansArabic-ExtraBold.ttf",
+  "status": 200,
+  "path": "assets/fonts/NotoSansArabic-ExtraBold.ttf",
+  "bytes": 256728,
+  "sha256": "7e71ce40463d7972a41f00292163a6e73e89b1a6a02c4c718de9867431e2d600",
+  "content_type": "font/ttf",
+  "cache": "REVALIDATED"
+ },
+ {
+  "url": "https://heto.cc.cd/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+  "status": 200,
+  "path": "cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+  "bytes": 1239,
+  "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
+  "content_type": "application/javascript",
+  "cache": null
+ }
+]
